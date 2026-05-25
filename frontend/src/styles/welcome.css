@@ -1,0 +1,48 @@
+.wrapper {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #eee;
+}
+
+.card {
+  width: 300px;
+  background: white;
+  border-radius: 6px;
+  overflow: hidden;
+  box-shadow: 0 0 6px rgba(0, 0, 0, 0.2);
+}
+
+.header {
+  height: 60px;
+  background-color: #ff6b6b;
+}
+
+.content {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.header-welcome {
+  font-size: 28px;
+  margin: 0;
+}
+
+.label-welcome {
+  font-size: 14px;
+}
+
+.input-welcome {
+  height: 35px;
+  padding: 5px;
+}
+
+.button-welcome {
+  height: 40px;
+  background-color: #7fa4cc;
+  border: none;
+  cursor: pointer;
+}
